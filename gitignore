@@ -1,0 +1,7 @@
+build/
+dist/
+*.db
+*.key
+*.salt
+*.log
+__pycache__/
